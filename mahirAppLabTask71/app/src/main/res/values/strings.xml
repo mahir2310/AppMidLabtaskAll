@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">PhotoGalleryApp</string>
+    <string name="gallery_title">Photo Gallery</string>
+    <string name="gallery_subtitle">Browse, filter, select, and zoom your favorite moments.</string>
+    <string name="category_all">All</string>
+    <string name="category_nature">Nature</string>
+    <string name="category_city">City</string>
+    <string name="category_animals">Animals</string>
+    <string name="category_food">Food</string>
+    <string name="category_travel">Travel</string>
+    <string name="selected_count">%1$d selected</string>
+    <string name="selected_count_default">0 selected</string>
+    <string name="delete_photos">Delete photos</string>
+    <string name="share_photos">Share photos</string>
+    <string name="add_photo">Add photo</string>
+    <string name="fullscreen_image">Fullscreen image</string>
+    <string name="back">Back</string>
+    <string name="photo_item">Photo item</string>
+    <string name="photos_deleted_message">%1$d photos deleted</string>
+    <string name="no_photos_selected">No photos selected</string>
+    <string name="photo_added_message">%1$s added</string>
+</resources>

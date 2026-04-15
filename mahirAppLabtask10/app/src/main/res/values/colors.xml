@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="brand_primary">#0F4C81</color>
+    <color name="brand_secondary">#2E8BC0</color>
+    <color name="brand_accent">#F17300</color>
+    <color name="surface_bg">#F4F7FB</color>
+    <color name="card_bg">#FFFFFFFF</color>
+    <color name="text_primary">#1F2937</color>
+    <color name="text_secondary">#5B6472</color>
+    <color name="success_green">#2E7D32</color>
+    <color name="danger_red">#C62828</color>
+    <color name="seat_blue">#1565C0</color>
+    <color name="chip_bg">#E8EEF5</color>
+    <color name="divider">#D9E2EC</color>
+    <color name="event_teal">#1D7874</color>
+    <color name="event_gold">#D97706</color>
+    <color name="event_plum">#8B5CF6</color>
+    <color name="event_slate">#334155</color>
+</resources>

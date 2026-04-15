@@ -1,0 +1,79 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Toolbar -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="?android:attr/buttonBarStyle">
+
+        <Button android:id="@+id/btnBack" android:text="@string/back" style="?android:attr/buttonBarButtonStyle" android:minWidth="48dp" android:minHeight="48dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <Button android:id="@+id/btnForward" android:text="@string/forward" style="?android:attr/buttonBarButtonStyle" android:minWidth="48dp" android:minHeight="48dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <Button android:id="@+id/btnRefresh" android:text="@string/refresh" style="?android:attr/buttonBarButtonStyle" android:minWidth="48dp" android:minHeight="48dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <Button android:id="@+id/btnHome" android:text="@string/home" style="?android:attr/buttonBarButtonStyle" android:minWidth="48dp" android:minHeight="48dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+    </LinearLayout>
+
+    <!-- Address bar -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <EditText
+            android:id="@+id/etUrl"
+            android:hint="@string/enter_url"
+            android:inputType="textUri"
+            android:autofillHints="url"
+            android:textColor="?android:attr/textColorPrimary"
+            android:minHeight="48dp"
+            android:maxWidth="400dp"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/btnGo"
+            android:text="@string/go"
+            android:minWidth="48dp"
+            android:minHeight="48dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <!-- Shortcut buttons -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="?android:attr/buttonBarStyle">
+
+            <Button android:id="@+id/btnGoogle" android:text="@string/google" style="?android:attr/buttonBarButtonStyle" android:minWidth="48dp" android:minHeight="48dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <Button android:id="@+id/btnYouTube" android:text="@string/youtube" style="?android:attr/buttonBarButtonStyle" android:minWidth="48dp" android:minHeight="48dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <Button android:id="@+id/btnWiki" android:text="@string/wikipedia" style="?android:attr/buttonBarButtonStyle" android:minWidth="48dp" android:minHeight="48dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <Button android:id="@+id/btnKhan" android:text="@string/khan_academy" style="?android:attr/buttonBarButtonStyle" android:minWidth="48dp" android:minHeight="48dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+        </LinearLayout>
+
+    </HorizontalScrollView>
+
+    <!-- WebView -->
+    <WebView
+        android:id="@+id/webView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+</LinearLayout>

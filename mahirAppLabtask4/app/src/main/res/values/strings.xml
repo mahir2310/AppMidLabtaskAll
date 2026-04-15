@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">mahirAppLabtask4</string>
+    <string name="gpa_label">GPA: %.2f</string>
+    <string name="student_name">Student Name: Mahir</string>
+    <string name="student_id">Student ID: 12345</string>
+    <string name="semester">Semester: Spring 2025</string>
+    <string name="department">Department: CSE</string>
+    <string name="subject_header">Subject</string>
+    <string name="obtained_header">Obtained</string>
+    <string name="total_header">Total</string>
+    <string name="grade_header">Grade</string>
+    <string name="gpa_initial">GPA: 0.0</string>
+    <string name="subject_hint">Subject Name</string>
+    <string name="obtained_hint">Obtained Marks</string>
+    <string name="total_hint">Total Marks</string>
+    <string name="add_subject">Add Subject</string>
+</resources>

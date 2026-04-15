@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">mahirAppLabtask6</string>
+    <string name="app_title">The Daily Reader</string>
+    <string name="bookmark">☆</string>
+    <string name="share">Share</string>
+    <string name="category">TECHNOLOGY</string>
+    <string name="title">The Future of Artificial Intelligence</string>
+    <string name="author">By John Smith • May 2026</string>
+    <string name="btn_intro">Introduction</string>
+    <string name="btn_key">Key Points</string>
+    <string name="btn_analysis">Analysis</string>
+    <string name="btn_conclusion">Conclusion</string>
+    <string name="sec_intro">Introduction</string>
+    <string name="intro_text">Artificial Intelligence is transforming industries across the globe. From healthcare to finance, AI systems are improving efficiency and enabling new innovations.
+Researchers and companies are investing billions into AI technologies to unlock new possibilities.</string>
+    <string name="sec_key">Key Points</string>
+    <string name="key_text">AI enables automation, better decision making, and predictive analytics.
+Modern machine learning models analyze massive datasets to discover patterns that humans cannot easily detect.</string>
+    <string name="sec_analysis">Analysis</string>
+    <string name="analysis_text">Despite the benefits, AI raises ethical concerns.
+Issues like bias in algorithms, job displacement, and privacy risks must be addressed carefully.</string>
+    <string name="sec_conclusion">Conclusion</string>
+    <string name="conclusion_text">The future of AI depends on responsible development and governance.
+If managed properly, AI can significantly improve human life.</string>
+    <string name="top">Top</string>
+    <string name="news_header_desc">News header image</string>
+    <string name="btn_intro_desc">Navigate to Introduction section</string>
+    <string name="btn_key_desc">Navigate to Key Points section</string>
+    <string name="btn_analysis_desc">Navigate to Analysis section</string>
+    <string name="btn_conclusion_desc">Navigate to Conclusion section</string>
+</resources>

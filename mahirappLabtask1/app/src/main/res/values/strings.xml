@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">mahirappLabtask1</string>
+
+    <!-- Title -->
+    <string name="title_registration_form">Student Registration Form</string>
+
+    <!-- EditText Hints -->
+    <string name="hint_student_id">Enter Student ID</string>
+    <string name="hint_full_name">Enter Full Name</string>
+    <string name="hint_email">Enter Email Address</string>
+    <string name="hint_password">Enter Password</string>
+    <string name="hint_age">Enter Age</string>
+
+    <!-- Labels -->
+    <string name="label_gender">Gender</string>
+    <string name="label_sports">Favorite Sports</string>
+    <string name="label_country">Select Country</string>
+    <string name="label_dob">Date of Birth</string>
+
+    <!-- Gender Options -->
+    <string name="gender_male">Male</string>
+    <string name="gender_female">Female</string>
+    <string name="gender_other">Other</string>
+
+    <!-- Sports Options -->
+    <string name="sports_football">Football</string>
+    <string name="sports_cricket">Cricket</string>
+    <string name="sports_basketball">Basketball</string>
+    <string name="sports_badminton">Badminton</string>
+
+    <!-- Buttons -->
+    <string name="btn_select_date">Select Date</string>
+    <string name="btn_submit">Submit</string>
+    <string name="btn_reset">Reset</string>
+
+    <!-- Date Selection -->
+    <string name="date_no_selection">No date selected</string>
+
+    <!-- Autofill Hints -->
+    <string name="autofill_hint_student_id">studentId</string>
+    <string name="autofill_hint_name">name</string>
+    <string name="autofill_hint_email">email</string>
+    <string name="autofill_hint_password">password</string>
+    <string name="autofill_hint_age">age</string>
+</resources>
